@@ -1,4 +1,4 @@
 Welcome to the Hellow World game!
 
-Link to [Second page](Secnd-Page)
+Link to [Second page](Second-Page)
 
